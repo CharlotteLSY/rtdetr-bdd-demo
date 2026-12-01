@@ -1,0 +1,5 @@
+RT-DETR/
+weights/
+outputs/
+*.pth
+__pycache__/
