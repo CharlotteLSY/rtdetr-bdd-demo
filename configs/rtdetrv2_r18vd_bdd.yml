@@ -1,0 +1,12 @@
+# RT-DETRv2-S (ResNet-18-vd) fine-tuned on the shared BDD100K 10k subset.
+# Inherits the official config; only the settings below differ.
+# The include path assumes the official repo is cloned into ./RT-DETR (see README).
+__include__: ['../RT-DETR/rtdetrv2_pytorch/configs/rtdetrv2/rtdetrv2_r18vd_120e_coco.yml']
+
+# Dataset category ids 1-10 are used directly as class indices; index 0 is unused.
+num_classes: 11
+remap_mscoco_category: False
+
+# Weights come from the BDD checkpoint, so do not download ImageNet backbone weights.
+PResNet:
+  pretrained: False
