@@ -7,7 +7,7 @@ Input: one image. Output: bounding boxes, class names, and confidence scores, pr
 ## 1. Install
 
 ```bash
-git clone <this-repo-url> rtdetr-bdd-demo
+git clone https://github.com/CharlotteLSY/rtdetr-bdd-demo.git
 cd rtdetr-bdd-demo
 
 # Official RT-DETR code (model definition). Must be cloned into ./RT-DETR
@@ -22,7 +22,7 @@ A GPU is optional; the script runs on CPU.
 
 ## 2. Download the weights
 
-Download `best.pth` from **[<Release / Drive link>]** and put it at:
+Download `best.pth` from [v1.0 release](https://github.com/CharlotteLSY/rtdetr-bdd-demo/releases/download/v1.0/best.pth) and put it at:
 
 ```text
 rtdetr-bdd-demo/weights/best.pth
